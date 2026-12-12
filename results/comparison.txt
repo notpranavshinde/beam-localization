@@ -1,0 +1,23 @@
+GWO exact optimum fraction 0 0.8
+GWO exact optimum fraction 500 0.7759114583333333
+GWO exact optimum fraction 2000 0.7826822916666667
+ppm             0       500     2000
+model                               
+Bayesian        90.0  85.312  81.680
+Grey wolf       85.0  77.188  75.703
+RBF SVM        100.0  95.039  79.453
+Random forest   90.0  94.805  85.078
+Template        90.0  85.195  81.680
+geometry        95.0  88.984  76.289
+physics         95.0  90.859  77.852
+stiffness       85.0  82.188  72.070
+                  low    high    gain
+model                                
+Bayesian       -6.328  18.285   5.547
+Grey wolf      -0.117  26.758  13.672
+RBF SVM       -13.243   1.484  -4.180
+Random forest -17.031   5.079  -3.945
+Template       -6.328  18.711   5.664
+geometry       -0.039   4.492   1.875
+physics         0.000   0.000   0.000
+stiffness     -11.328  31.836   8.672

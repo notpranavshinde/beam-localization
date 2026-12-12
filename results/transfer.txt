@@ -1,0 +1,19 @@
+max refinement ppm 0.009791000011318829 healthy 0.030198092360045337
+shift rms/max ppm 66.95071729551935 276.3420122610114
+healthy diff percent [-0.0171432  -0.06780312 -0.15237046 -0.26974681 -0.41898739 -0.60184229]
+Python fixed accuracy, CI, delta CI, Brier, coverage, accepted acc, near/far [61.7188 46.4988 76.4178  0.      0.      0.7115 87.6447 63.3212 96.5278
+ 26.9097]
+Python dense accuracy, CI, delta CI, Brier, coverage, accepted acc, near/far [9.84375e+01 9.75984e+01 9.90741e+01 2.19039e+01 5.20551e+01 2.52000e-02
+ 9.27373e+01 9.97504e+01 9.81481e+01 9.87269e+01]
+Python linear accuracy, CI, delta CI, Brier, coverage, accepted acc, near/far [ 94.4155  91.1162  97.2801  19.7917  46.2095   0.1338  34.9248 100.
+  99.2477  89.5833]
+Python posterior accuracy, CI, delta CI, Brier, coverage, accepted acc, near/far [9.89005e+01 9.84664e+01 9.92766e+01 2.25694e+01 5.23452e+01 1.70000e-02
+ 9.57176e+01 9.97582e+01 9.87847e+01 9.90162e+01]
+ANSYS fixed accuracy, CI, delta CI, Brier, coverage, accepted acc, near/far [61.7477 46.556  76.4178  0.      0.      0.7126 87.6447 63.2552 96.5278
+ 26.9676]
+ANSYS dense accuracy, CI, delta CI, Brier, coverage, accepted acc, near/far [9.83507e+01 9.74537e+01 9.90162e+01 2.17867e+01 5.19387e+01 2.57000e-02
+ 9.28530e+01 9.97195e+01 9.79745e+01 9.87269e+01]
+ANSYS linear accuracy, CI, delta CI, Brier, coverage, accepted acc, near/far [ 94.647   91.4352  97.3958  19.9074  46.4988   0.1333  34.4618 100.
+  99.2477  90.0463]
+ANSYS posterior accuracy, CI, delta CI, Brier, coverage, accepted acc, near/far [9.88715e+01 9.84375e+01 9.92766e+01 2.24826e+01 5.23445e+01 1.73000e-02
+ 9.57176e+01 9.97279e+01 9.86690e+01 9.90741e+01]

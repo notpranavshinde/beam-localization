@@ -1,0 +1,8 @@
+/tmp/
+/output/
+/.playwright-cli/
+__pycache__/
+*.zip
+/*.pdf
+/report.*
+/proof.png

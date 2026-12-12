@@ -1,0 +1,20 @@
+3D vs beam RMS ppm 1171.6871265326263
+solid 0 stiffness 85.0 0.3135
+solid 0 geometry 95.0 0.111
+solid 0 physics 95.0 0.0903
+solid 500 stiffness 82.188 0.3234
+solid 500 geometry 88.984 0.1627
+solid 500 physics 90.859 0.1414
+solid 2000 stiffness 72.07 0.4579
+solid 2000 geometry 76.289 0.3842
+solid 2000 physics 77.852 0.3553
+refinement RMS and peak ppm 74.29187498138447 170.8401787746625
+solid_fine 0 stiffness 100.0 0.0071
+solid_fine 0 geometry 100.0 0.0951
+solid_fine 0 physics 100.0 0.095
+solid_fine 500 stiffness 97.07 0.0541
+solid_fine 500 geometry 88.086 0.149
+solid_fine 500 physics 88.672 0.1393
+solid_fine 2000 stiffness 75.781 0.389
+solid_fine 2000 geometry 73.633 0.433
+solid_fine 2000 physics 74.023 0.4252
